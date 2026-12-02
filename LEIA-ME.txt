@@ -1,0 +1,2 @@
+RemindTask Web - versão básica
+Publique index.html, app.js e style.css na raiz de um repositório GitHub Pages. Não envie bancos locais, senhas ou chaves secretas. A chave publishable está configurada. Use o mesmo login do PC. A sessão termina ao recarregar a página. Sincronização por consulta a cada 15 segundos enquanto aberto. Requer internet; não possui fila offline, alarmes, listas, projetos ou expansão de recorrências. Não altera o esquema existente. Interface baseada no CSS original, não é migração integral do FocusWeek.
